@@ -16,6 +16,20 @@ header {
       justify-content: space-between;
       align-items: center;
 
+      .header-brand,
+      .header-actions {
+        display: flex;
+        align-items: center;
+
+        &.header-brand {
+          gap: 2rem;
+        }
+
+        &.header-actions {
+          gap: 0.5rem;
+        }
+      }
+
       .site-title {
         margin: 0px;
         font-size: 1.25rem;
@@ -24,9 +38,18 @@ header {
         color: #137fec;
       }
 
-      .header-actions {
+      nav {
         display: flex;
-        gap: 0.5rem;
+        gap: 1.5rem;
+
+        a {
+          color: #4b5563;
+          text-decoration: inherit;
+
+          &:hover {
+            color: #137fec;
+          }
+        }
       }
     }
   }
