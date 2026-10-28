@@ -63,6 +63,7 @@ header .container .header-inner .site-title {
 }
 header .container .header-inner div.search {
   display: flex;
+  align-items: stretch;
   gap: 0;
 }
 header .container .header-inner div.search input {
@@ -90,6 +91,11 @@ header .container .header-inner button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+}
+header .container .header-inner .search input:focus-visible,
+header .container .header-inner button:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 3px;
 }
 header .container .header-inner nav {
   display: flex;
