@@ -8,6 +8,20 @@ section {
   }
 }
 
+a {
+  color: var(--text-color);
+  text-decoration: none;
+
+  &:hover {
+    color: var(--primary-color);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 3px;
+  }
+}
+
 .container {
   width: 100%;
   max-width: 90vw;

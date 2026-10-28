@@ -7,6 +7,18 @@ section .main {
   flex-grow: 1;
 }
 
+a {
+  color: var(--text-color);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--primary-color);
+}
+a:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 3px;
+}
+
 .container {
   width: 100%;
   max-width: 90vw;
@@ -83,13 +95,6 @@ header .container .header-inner nav {
   display: flex;
   gap: 1.5rem;
 }
-header .container .header-inner nav a {
-  color: var(--text-color);
-  text-decoration: inherit;
-}
-header .container .header-inner nav a:hover {
-  color: var(--primary-color);
-}
 
 footer {
   border-top: 1px solid var(--border-color);
@@ -106,13 +111,6 @@ footer .footer-nav {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem 1.5rem;
-}
-footer .footer-nav a {
-  color: var(--text-color);
-  text-decoration: inherit;
-}
-footer .footer-nav a:hover {
-  color: var(--primary-color);
 }
 footer p {
   color: var(--text-color);
