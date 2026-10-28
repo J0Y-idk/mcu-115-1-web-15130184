@@ -7,20 +7,21 @@ section .main {
   flex-grow: 1;
 }
 
+.container {
+  width: 100%;
+  max-width: 90vw;
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
 header {
   border-bottom: solid 1px var(--border-color);
 }
 header .material-symbols-outlined {
   font-size: 1.5rem;
   line-height: 1;
-}
-header .container {
-  width: 100%;
-  max-width: 90vw;
-  box-sizing: border-box;
-  margin: 0px auto;
-  padding-left: 2rem;
-  padding-right: 2rem;
 }
 header .container .header-inner {
   height: 4rem;
@@ -93,15 +94,7 @@ header .container .header-inner nav a:hover {
 footer {
   border-top: 1px solid var(--border-color);
 }
-footer .container {
-  width: 100%;
-  max-width: 90vw;
-  box-sizing: border-box;
-  margin: 0px auto;
-  padding-left: 2rem;
-  padding-right: 2rem;
-}
-footer .container > div {
+footer .footer-inner {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
@@ -109,16 +102,16 @@ footer .container > div {
   gap: 1rem 1.5rem;
   padding-block: 1rem;
 }
-footer .container nav {
+footer .footer-nav {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem 1.5rem;
 }
-footer .container nav a {
+footer .footer-nav a {
   color: var(--text-color);
   text-decoration: inherit;
 }
-footer .container nav a:hover {
+footer .footer-nav a:hover {
   color: var(--primary-color);
 }
 footer p {
