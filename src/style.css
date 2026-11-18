@@ -249,6 +249,13 @@ header .material-symbols-outlined {
   font-weight: 600;
   line-height: 1.5rem;
 }
+.book-main .books > div h4 a:hover {
+  color: var(--primary-color);
+}
+.book-main .books > div h4 a:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 3px;
+}
 .book-main .books > div span:first-of-type {
   color: var(--gray-color-500);
 }
