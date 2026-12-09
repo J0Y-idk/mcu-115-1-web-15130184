@@ -31,3 +31,13 @@ main.wrapper > div[id] {
 body {
   background-color: var(--background-color);
 }
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+main.wrapper {
+  overflow-wrap: anywhere;
+}
